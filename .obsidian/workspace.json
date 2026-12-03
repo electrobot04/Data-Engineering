@@ -8,31 +8,31 @@
         "type": "tabs",
         "children": [
           {
-            "id": "6b5dfc9e42f46453",
+            "id": "e942284324c289d0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Unit - 2 Data Quality and Cleaning/Unit 2 Data Cleaning (Data Cleansing).md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Unit 2 Data Cleaning (Data Cleansing)"
-            }
-          },
-          {
-            "id": "6517f324f0ac82ce",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pandas.md",
+                "file": "MySQL.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pandas"
+              "title": "MySQL"
+            }
+          },
+          {
+            "id": "b7dcd87c793a3825",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Unit - 3 Data Integration & Storage/(About) Boom Filters - Introduction and Implementation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "(About) Boom Filters - Introduction and Implementation"
             }
           }
         ]
@@ -92,13 +92,26 @@
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
+          },
+          {
+            "id": "6d9ffc738d970eab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Unit - 3 Data Integration & Storage/(Main) Unit 3 - Data Integration & Storage.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "(Main) Unit 3 - Data Integration & Storage"
+            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "c2d0e1e906bab85c",
@@ -203,34 +216,41 @@
       "bases:Create new base": false
     }
   },
-  "active": "6b5dfc9e42f46453",
+  "active": "5e9328505379d7f9",
   "lastOpenFiles": [
+    "Assignments/Assignment_2/Exercise2.ipynb",
+    "Assignments/Assignment_2/Exercise2 (1).ipynb",
+    "Assignments/Assignment_2",
+    "Pandas.md",
+    "Unit - 2 Data Quality and Cleaning/(Questions) Unit 2 - Data Cleaning.md",
+    "Unit - 2 Data Quality and Cleaning/(Main) Unit 2 Data Cleaning (Data Cleansing).md",
+    "Unit - 3 Data Integration & Storage/(About) Boom Filters - Introduction and Implementation.md",
+    "Unit - 3 Data Integration & Storage/(About) What are ACID Transactions?.md",
+    "Unit - 3 Data Integration & Storage/(Main) Unit 3 - Data Integration & Storage.md",
+    "Unit - 3 Data Integration & Storage/(Questions) Unit 3 - Data Integration & Storage.md",
+    "Unit - 3 Data Integration & Storage/Images/Pasted image 20261129194859.png",
+    "Unit - 3 Data Integration & Storage/Images/Pasted image 20261129192114.png",
+    "Unit - 3 Data Integration & Storage/Images/Pasted image 20261129192810.png",
+    "Unit - 3 Data Integration & Storage/Images/Pasted image 20261129192434.png",
+    "Unit - 3 Data Integration & Storage/Images/Pasted image 20261129192404.png",
+    "README.md",
+    "MySQL.md",
+    "Unit - 3 Data Integration & Storage/Images/Pasted image 20261126153601.png",
+    "Unit - 3 Data Integration & Storage/Images",
+    "Unit - 3 Data Integration & Storage/(About) RAID (Redundant Array of Independent Disks).md",
+    "Unit - 3 Data Integration & Storage/Images/Pasted image 20261129184002.png",
+    "Unit - 3 Data Integration & Storage/Images/Pasted image 20261129181537.png",
+    "Unit - 3 Data Integration & Storage/Images/Pasted image 20261129181343.png",
+    "Unit - 3 Data Integration & Storage/Images/Pasted image 20261129175604.png",
+    "Unit - 3 Data Integration & Storage",
     "Unit - 2 Data Quality and Cleaning/Coding Experiment/archive.zip",
     "Unit - 2 Data Quality and Cleaning/Coding Experiment",
-    "Pandas.md",
-    "Unit - 2 Data Quality and Cleaning/Image/Pasted image 20261121182040.png",
-    "Unit - 2 Data Quality and Cleaning/Unit 2 Data Cleaning (Data Cleansing).md",
-    "Unit - 2 Data Quality and Cleaning/Image/Pasted image 20261121183744.png",
-    "Unit - 2 Data Quality and Cleaning/Image/Pasted image 20261121182839.png",
     "Unit - 2 Data Quality and Cleaning/(About) skewness.md",
     "Unit - 2 Data Quality and Cleaning/(About) Mean, Median, Mode.md",
     "Unit - 2 Data Quality and Cleaning/(About) How to Calculate Skewness.md",
-    "MySQL.md",
     "Data_cleaning_is_a_machine_learning_problem_that_needs_data_systems_help.pdf",
     "Paper_1.pdf",
     "DATA_VALIDATION_FOR_MACHINE_LEARNING.pdf",
-    "What_Should_Data_Science_Education_Do_with_Large.pdf",
-    "Paper_2.pdf",
-    "How_to_Clean_Your_Data_in_Python.pdf",
-    "From_Chaos_to_Clarity_Streamlining_Data_Cleansing_Using_Large_Language_Models.pdf",
-    "DatManagement_Challenges_in_Production_Machine_Learning.pdf",
-    "Unit - 2 Data Quality and Cleaning/Image/Pasted image 20261115213148.png",
-    "Unit - 2 Data Quality and Cleaning/Image",
-    "Unit - 2 Data Quality and Cleaning/Image/Pasted image 20261115233555.png",
-    "Unit - 2 Data Quality and Cleaning/Image/Pasted image 20261115215705.png",
-    "Unit - 2 Data Quality and Cleaning/Image/Pasted image 20261115215602.png",
-    "Unit - 2 Data Quality and Cleaning/Image/Pasted image 20261115215349.png",
-    "Unit - 2 Data Quality and Cleaning/Image/Pasted image 20261115215201.png",
-    "Unit - 2 Data Quality and Cleaning/Image/Pasted image 20261115214444.png"
+    "What_Should_Data_Science_Education_Do_with_Large.pdf"
   ]
 }
